@@ -1,0 +1,6 @@
+#!/Users/dipasmitadebroy/Documents/Artificial_Intelligence/ml_projects/CardSense/.venv/bin/python3.11
+import sys
+from magika.cli.magika_rust_client_not_found_warning import main
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(main())

@@ -1,0 +1,6 @@
+# CardSense Configuration
+anthropic_api_key: ""          # paste your key here
+statements_dir: "~/CardSense/statements"
+output_dir: "~/CardSense/output"
+model: "claude-sonnet-4-6"
+max_tokens: 4096

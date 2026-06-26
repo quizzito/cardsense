@@ -1,0 +1,234 @@
+{
+  "td-infinite-visa": {
+    "name": "TD Infinite First Class Visa",
+    "issuer": "TD",
+    "color": "#54B948",
+    "text_color": "#ffffff",
+    "network": "Visa",
+    "keywords": ["TD INFINITE", "TD FIRST CLASS", "TD VISA INFINITE"]
+  },
+  "td-aeroplan-visa": {
+    "name": "TD Aeroplan Visa Infinite",
+    "issuer": "TD",
+    "color": "#54B948",
+    "text_color": "#ffffff",
+    "network": "Visa",
+    "keywords": ["TD AEROPLAN", "AEROPLAN VISA"]
+  },
+  "td-cashback-visa": {
+    "name": "TD Cash Back Visa Infinite",
+    "issuer": "TD",
+    "color": "#54B948",
+    "text_color": "#ffffff",
+    "network": "Visa",
+    "keywords": ["TD CASH BACK", "TD CASHBACK VISA"]
+  },
+  "rbc-avion-visa": {
+    "name": "RBC Avion Visa Infinite",
+    "issuer": "RBC",
+    "color": "#003168",
+    "text_color": "#ffffff",
+    "network": "Visa",
+    "keywords": ["RBC AVION", "ROYAL BANK AVION", "RBC VISA INFINITE"]
+  },
+  "rbc-cashback-mc": {
+    "name": "RBC Cash Back Mastercard",
+    "issuer": "RBC",
+    "color": "#003168",
+    "text_color": "#ffffff",
+    "network": "Mastercard",
+    "keywords": ["RBC CASH BACK MASTERCARD", "ROYAL BANK MASTERCARD"]
+  },
+  "rbc-ion-visa": {
+    "name": "RBC ION Visa",
+    "issuer": "RBC",
+    "color": "#003168",
+    "text_color": "#ffffff",
+    "network": "Visa",
+    "keywords": ["RBC ION", "ROYAL BANK ION"]
+  },
+  "bmo-eclipse-visa": {
+    "name": "BMO eclipse Visa Infinite",
+    "issuer": "BMO",
+    "color": "#0075BE",
+    "text_color": "#ffffff",
+    "network": "Visa",
+    "keywords": ["BMO ECLIPSE", "BMO VISA INFINITE"]
+  },
+  "bmo-cashback-mc": {
+    "name": "BMO CashBack World Elite Mastercard",
+    "issuer": "BMO",
+    "color": "#0075BE",
+    "text_color": "#ffffff",
+    "network": "Mastercard",
+    "keywords": ["BMO CASHBACK", "BMO WORLD ELITE", "BMO MASTERCARD"]
+  },
+  "scotia-gold-amex": {
+    "name": "Scotiabank Gold American Express",
+    "issuer": "Scotiabank",
+    "color": "#EC111A",
+    "text_color": "#ffffff",
+    "network": "Amex",
+    "keywords": ["SCOTIABANK GOLD", "SCOTIA GOLD AMEX", "SCOTIABANK AMERICAN EXPRESS"]
+  },
+  "scotia-passport-visa": {
+    "name": "Scotiabank Passport Visa Infinite",
+    "issuer": "Scotiabank",
+    "color": "#EC111A",
+    "text_color": "#ffffff",
+    "network": "Visa",
+    "keywords": ["SCOTIABANK PASSPORT", "SCOTIA PASSPORT VISA"]
+  },
+  "cibc-dividend-visa": {
+    "name": "CIBC Dividend Visa Infinite",
+    "issuer": "CIBC",
+    "color": "#B00B1C",
+    "text_color": "#ffffff",
+    "network": "Visa",
+    "keywords": ["CIBC DIVIDEND", "CIBC VISA INFINITE"]
+  },
+  "cibc-aeroplan-visa": {
+    "name": "CIBC Aeroplan Visa Infinite",
+    "issuer": "CIBC",
+    "color": "#B00B1C",
+    "text_color": "#ffffff",
+    "network": "Visa",
+    "keywords": ["CIBC AEROPLAN", "CIBC AEROPLAN VISA"]
+  },
+  "cibc-costco-mc": {
+    "name": "CIBC Costco Mastercard",
+    "issuer": "CIBC",
+    "color": "#B00B1C",
+    "text_color": "#ffffff",
+    "network": "Mastercard",
+    "keywords": ["CIBC COSTCO", "COSTCO MASTERCARD", "COSTCO CITI"]
+  },
+  "amex-cobalt": {
+    "name": "American Express Cobalt",
+    "issuer": "Amex",
+    "color": "#016FD0",
+    "text_color": "#ffffff",
+    "network": "Amex",
+    "keywords": ["AMERICAN EXPRESS COBALT", "AMEX COBALT"]
+  },
+  "amex-gold": {
+    "name": "American Express Gold Rewards",
+    "issuer": "Amex",
+    "color": "#C9A84C",
+    "text_color": "#1a1a1a",
+    "network": "Amex",
+    "keywords": ["AMERICAN EXPRESS GOLD", "AMEX GOLD REWARDS"]
+  },
+  "amex-platinum": {
+    "name": "American Express Platinum",
+    "issuer": "Amex",
+    "color": "#8A8A8A",
+    "text_color": "#ffffff",
+    "network": "Amex",
+    "keywords": ["AMERICAN EXPRESS PLATINUM", "AMEX PLATINUM", "THE PLATINUM CARD"]
+  },
+  "amex-simplycash": {
+    "name": "Amex SimplyCash Preferred",
+    "issuer": "Amex",
+    "color": "#016FD0",
+    "text_color": "#ffffff",
+    "network": "Amex",
+    "keywords": ["SIMPLYCASH", "SIMPLY CASH"]
+  },
+  "wealthsimple-cash": {
+    "name": "Wealthsimple Cash Card",
+    "issuer": "Wealthsimple",
+    "color": "#32302F",
+    "text_color": "#ffffff",
+    "network": "Visa",
+    "keywords": ["WEALTHSIMPLE", "WEALTHSIMPLE CASH"]
+  },
+  "neo-mastercard": {
+    "name": "Neo Financial Mastercard",
+    "issuer": "Neo",
+    "color": "#4B2E83",
+    "text_color": "#ffffff",
+    "network": "Mastercard",
+    "keywords": ["NEO FINANCIAL", "NEO MASTERCARD"]
+  },
+  "rogers-red-mc": {
+    "name": "Rogers Red World Elite Mastercard",
+    "issuer": "Rogers",
+    "color": "#DA0000",
+    "text_color": "#ffffff",
+    "network": "Mastercard",
+    "keywords": ["ROGERS RED", "ROGERS MASTERCARD", "ROGERS WORLD ELITE"]
+  },
+  "tangerine-mc": {
+    "name": "Tangerine Money-Back Mastercard",
+    "issuer": "Tangerine",
+    "color": "#FF6900",
+    "text_color": "#ffffff",
+    "network": "Mastercard",
+    "keywords": ["TANGERINE", "TANGERINE MONEY BACK", "TANGERINE MASTERCARD"]
+  },
+  "simplii-visa": {
+    "name": "Simplii Financial Cash Back Visa",
+    "issuer": "Simplii",
+    "color": "#B00B1C",
+    "text_color": "#ffffff",
+    "network": "Visa",
+    "keywords": ["SIMPLII", "SIMPLII FINANCIAL", "SIMPLII VISA"]
+  },
+  "pc-mastercard": {
+    "name": "PC Financial Mastercard",
+    "issuer": "PC Financial",
+    "color": "#003C71",
+    "text_color": "#ffffff",
+    "network": "Mastercard",
+    "keywords": ["PC FINANCIAL", "PRESIDENTS CHOICE", "PC MASTERCARD"]
+  },
+  "mbna-rewards-mc": {
+    "name": "MBNA Rewards World Elite Mastercard",
+    "issuer": "MBNA",
+    "color": "#0066A1",
+    "text_color": "#ffffff",
+    "network": "Mastercard",
+    "keywords": ["MBNA REWARDS", "MBNA WORLD ELITE", "MBNA MASTERCARD"]
+  },
+  "national-bank-mc": {
+    "name": "National Bank Mastercard",
+    "issuer": "National Bank",
+    "color": "#D7282F",
+    "text_color": "#ffffff",
+    "network": "Mastercard",
+    "keywords": ["NATIONAL BANK", "BANQUE NATIONALE", "NBC MASTERCARD"]
+  },
+  "desjardins-visa": {
+    "name": "Desjardins Visa Odyssey",
+    "issuer": "Desjardins",
+    "color": "#007B40",
+    "text_color": "#ffffff",
+    "network": "Visa",
+    "keywords": ["DESJARDINS", "CAISSE POPULAIRE", "DESJARDINS VISA"]
+  },
+  "canadian-tire-mc": {
+    "name": "Canadian Tire Triangle Mastercard",
+    "issuer": "Canadian Tire",
+    "color": "#CC0000",
+    "text_color": "#ffffff",
+    "network": "Mastercard",
+    "keywords": ["CANADIAN TIRE", "TRIANGLE MASTERCARD", "CT MASTERCARD"]
+  },
+  "eq-bank-card": {
+    "name": "EQ Bank Card",
+    "issuer": "EQ Bank",
+    "color": "#00A9A5",
+    "text_color": "#ffffff",
+    "network": "Visa",
+    "keywords": ["EQ BANK", "EQUITABLE BANK CARD"]
+  },
+  "koho-visa": {
+    "name": "Koho Prepaid Visa",
+    "issuer": "Koho",
+    "color": "#00D4AA",
+    "text_color": "#1a1a1a",
+    "network": "Visa",
+    "keywords": ["KOHO", "KOHO VISA", "KOHO PREPAID"]
+  }
+}
